@@ -1,7 +1,7 @@
 ---
 description: 'Pong implemented in Python with curses library'
 imports:
-  - python-console-app-template # spec source available at https://github.com/Codeplain-ai/codeplain/blob/main/standard_template_library/
+  - python-console-app-template
 ---
 
 ***definitions***
