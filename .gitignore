@@ -7,6 +7,8 @@ logging_config.yaml
 
 # Plain
 **/build/
+**/plain_module/
+**/.rs-toolkit/
 **/plain_modules/*/
 **/conformance_tests/
 **/node_plain_modules/

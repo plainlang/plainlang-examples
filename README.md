@@ -15,26 +15,33 @@ pong/
   python/
   flutter/
 task-manager/
+  python/
   react/
 ```
 
-Please see `README` files in respective folders for details on how the examples should be rendered and run.
+Please see `README` files in respective folders for details on how the examples should be regenerated and run.
 
 ## Prerequisites
 
-Examples require that `codeplain` client is installed. You can check if you have the client installed using the command:
+These examples are regenerated with [rs-toolkit](https://github.com/plainlang/rs-toolkit), the regenerative software toolkit for your favourite AI coding agent. It turns ***plain specs into working, tested code.
+
+rs-toolkit needs Node.js 22 or newer and Python 3.8 or newer. Install it using the command:
 
 ```bash
-codeplain
+npx @plainlang/rs-toolkit install
 ```
 
-If you get `command not found` or similar error, you can install the `codeplain` client using the following command:
+The installer asks for a scope. Choose `project` to install it only in the current folder, so run the command in the folder of the example. Choose `global` to use it in all your projects. For all options, see the [installation instructions](https://github.com/plainlang/rs-toolkit#installation).
 
-```bash
-curl -fsSL https://codeplain.ai/install.sh | bash
+After rs-toolkit is installed, open the folder of an example in your agent and regenerate the code from its ***plain specification file:
+
+```text
+/regenerate name_of_specs_file.plain
 ```
 
-After the `codeplain` client is successfully installed, you can render ***plain specification files to software code using the command:
+### Other regeneration tools
+
+The examples also work with other regeneration tools that speak ***plain, such as [codeplain](https://github.com/Codeplain-ai/codeplain). With codeplain installed, run this command in the folder of an example:
 
 ```bash
 codeplain name_of_specs_file.plain
@@ -45,20 +52,19 @@ codeplain name_of_specs_file.plain
 ### Documentation
 
 - For more details on the ***plain format, see the [***plain language specification](https://www.plainlang.org/).
-- For step-by-step instructions for creating your first ***plain project see the [Kickstart your ***plain project](https://github.com/Codeplain-ai/codeplain/blob/main/docs/starting_a_plain_project_from_scratch.md).
-- For complete CLI documentation and usage examples, see [plain2code CLI documentation](https://github.com/Codeplain-ai/codeplain/blob/main/docs/plain2code_cli.md).
+- For creating your own ***plain project, adding features and all available skills, see the [rs-toolkit documentation](https://github.com/plainlang/rs-toolkit#readme).
 
 ### Configuration file
 
-Examples include a `config.yaml` file that is used to provide per-project (per example) configuration for the `codeplain` CLI. `config.yaml` can include all CLI parameters, so you can keep example-specific flags/settings versioned with the project.
+Each example includes a `config.yaml` file with its settings, such as the test scripts, the folder with the test scenarios and the folder for the generated code.
 
 ### Test scenarios
 
 Each functionality in a `.plain` file starts with a `# <func-id>` heading. Its test scenarios are in a
-separate test plain file, by convention `tests/<module>/<func-id>.plain`. The `codeplain` client reads
-the folder named by `tests-folder` in `config.yaml` and generates the conformance tests from the
-scenarios it finds there.
+separate test plain file, by convention `tests/<module>/<func-id>.plain`. The
+folder is named by `tests-folder` in `config.yaml`, and the conformance tests are generated from the
+scenarios in it.
 
 ### Scripts
 
-Folder `scripts` contains scripts used by *codeplain platform to run unit and conformance tests against these examples.
+Folder `scripts` contains scripts that run the unit and conformance tests of these examples.
