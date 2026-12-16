@@ -1,7 +1,7 @@
 ---
 description: '"hello, world" in Plain (Go lang version)'
 imports:
-  - golang-console-app-template # spec source available at https://github.com/Codeplain-ai/codeplain/blob/main/standard_template_library/
+  - golang-console-app-template
 ---
 
 > Comments in ***plain are for human readers only and should start with '>' character.

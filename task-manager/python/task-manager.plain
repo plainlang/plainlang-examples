@@ -1,7 +1,7 @@
 ---
 description: 'A task manager application'
 imports:
-  - python-tui-app-template # spec source available at https://github.com/Codeplain-ai/codeplain/blob/main/standard_template_library/
+  - python-tui-app-template
 ---
 
 ***definitions***
