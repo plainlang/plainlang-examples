@@ -12,20 +12,20 @@ The `pexpect` and `pyte` packages need to be installed for the example to run:
 pip install pexpect pyte
 ```
 
-# How to render the example
+# How to regenerate the example
 
-You can run the example with the `codeplain` command:
+You can regenerate the example with [rs-toolkit](https://github.com/plainlang/rs-toolkit). Run this command in your agent, from this folder:
 
-```bash
-codeplain task-manager.plain
+```text
+/regenerate task-manager.plain
 ```
 
 # How to run the generated code
 
-After the rendering is finished, you can run the generated software code using the command:
+After the code is regenerated, you can run it using the command:
 
 ```bash
 python3 build/taskmgr.py
 ```
 
-See [top-level README](../../README.md) for additional information and help for troubleshooting the examples.
+See [top-level README](../../README.md) for the prerequisites and additional information.
